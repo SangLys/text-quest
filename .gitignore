@@ -1,0 +1,12 @@
+# Machine-specific Claude Code permissions - not worth sharing between PCs
+.claude/settings.local.json
+
+# Saved games belong to whoever played them
+saves/
+
+# Build leftovers
+*.pdb
+*.obj
+
+# TextQuest.exe is deliberately NOT ignored: it is 103KB, self-contained, and
+# means a fresh clone can be played by double-clicking without building.
